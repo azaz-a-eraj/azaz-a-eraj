@@ -1,6 +1,6 @@
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/azaz-a-eraj/azaz-a-eraj/main/assets/banner-v4-dark.svg">
-  <img src="https://raw.githubusercontent.com/azaz-a-eraj/azaz-a-eraj/main/assets/banner-v4-light.svg" width="100%" alt="Azaz Ahmed Eraj, AI Automation Engineer and Full-Stack Developer. I build AI agents, business automation and complete software products, delivered end to end: planning, design, development, testing, launch and ongoing support.">
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/azaz-a-eraj/azaz-a-eraj/main/assets/banner-v6-dark.svg">
+  <img src="https://raw.githubusercontent.com/azaz-a-eraj/azaz-a-eraj/main/assets/banner-v6-light.svg" width="100%" alt="Azaz Ahmed Eraj, AI Automation Engineer and Full-Stack Developer. I build AI agents, business automation and complete software products, delivered end to end: planning, design, development, testing, launch and ongoing support.">
 </picture>
 
 ### What I deliver
