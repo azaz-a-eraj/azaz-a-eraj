@@ -1,20 +1,20 @@
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/azaz-a-eraj/azaz-a-eraj/main/assets/banner-v3-dark.svg">
-  <img src="https://raw.githubusercontent.com/azaz-a-eraj/azaz-a-eraj/main/assets/banner-v3-light.svg" width="100%" alt="Azaz Ahmed Eraj, AI Automation Engineer and Full-Stack Developer. I build AI agents, business automation and complete software products, delivered end to end: planning, design, development, testing, launch and ongoing support.">
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/azaz-a-eraj/azaz-a-eraj/main/assets/banner-v4-dark.svg">
+  <img src="https://raw.githubusercontent.com/azaz-a-eraj/azaz-a-eraj/main/assets/banner-v4-light.svg" width="100%" alt="Azaz Ahmed Eraj, AI Automation Engineer and Full-Stack Developer. I build AI agents, business automation and complete software products, delivered end to end: planning, design, development, testing, launch and ongoing support.">
 </picture>
 
 ### What I deliver
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/azaz-a-eraj/azaz-a-eraj/main/assets/services-v3-dark.svg">
-  <img src="https://raw.githubusercontent.com/azaz-a-eraj/azaz-a-eraj/main/assets/services-v3-light.svg" width="100%" alt="AI agents and chatbots, workflow automation, trading and fintech bots, SaaS and web apps, CRM and business apps, AI integrations, APIs and integrations, data and web scraping, internal tools, UI/UX and landing pages, DevOps and cloud, QA and test automation.">
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/azaz-a-eraj/azaz-a-eraj/main/assets/services-v4-dark.svg">
+  <img src="https://raw.githubusercontent.com/azaz-a-eraj/azaz-a-eraj/main/assets/services-v4-light.svg" width="100%" alt="AI agents and chatbots, workflow automation, trading and fintech bots, SaaS and web apps, CRM and business apps, AI integrations, APIs and integrations, data and web scraping, internal tools, UI/UX and landing pages, DevOps and cloud, QA and test automation.">
 </picture>
 
 ### How I deliver
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/azaz-a-eraj/azaz-a-eraj/main/assets/steps-v3-dark.svg">
-  <img src="https://raw.githubusercontent.com/azaz-a-eraj/azaz-a-eraj/main/assets/steps-v3-light.svg" width="100%" alt="Discover, plan, design, build, test, launch, support.">
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/azaz-a-eraj/azaz-a-eraj/main/assets/steps-v4-dark.svg">
+  <img src="https://raw.githubusercontent.com/azaz-a-eraj/azaz-a-eraj/main/assets/steps-v4-light.svg" width="100%" alt="Discover, plan, design, build, test, launch, support.">
 </picture>
 
 ### Tech stack
@@ -24,6 +24,6 @@
 </p>
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/azaz-a-eraj/azaz-a-eraj/main/assets/ai-tools-v3-dark.svg">
-  <img src="https://raw.githubusercontent.com/azaz-a-eraj/azaz-a-eraj/main/assets/ai-tools-v3-light.svg" width="100%" alt="LLM agents, OpenAI, Claude, MCP, RAG, prompt engineering, Telegram bots, web scraping, Playwright, webhooks, scheduled jobs.">
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/azaz-a-eraj/azaz-a-eraj/main/assets/ai-tools-v4-dark.svg">
+  <img src="https://raw.githubusercontent.com/azaz-a-eraj/azaz-a-eraj/main/assets/ai-tools-v4-light.svg" width="100%" alt="LLM agents, OpenAI, Claude, MCP, RAG, prompt engineering, Telegram bots, web scraping, Playwright, webhooks, scheduled jobs.">
 </picture>
